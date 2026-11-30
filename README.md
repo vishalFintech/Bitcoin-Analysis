@@ -95,7 +95,7 @@ If you ever wish to refresh or use a custom dataset:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/Bitcoin-Analysis.git
+   git clone https://github.com/itsme1222/Bitcoin-Analysis.git
    cd Bitcoin-Analysis
    ```
 
