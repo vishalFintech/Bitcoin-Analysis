@@ -95,8 +95,8 @@ If you ever wish to refresh or use a custom dataset:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/bitcoin-market-analysis.git
-   cd bitcoin-market-analysis
+   git clone https://github.com/<your-username>/Bitcoin-Analysis.git
+   cd Bitcoin-Analysis
    ```
 
 2. **(Optional) Create and activate a virtual environment:**
