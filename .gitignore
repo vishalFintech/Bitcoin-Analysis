@@ -15,6 +15,10 @@ env/
 .DS_Store
 Thumbs.db
 
+# Personal notes (not for public repo)
+INDUSTRIAL_TRAINING_REPORT.md
+PRESENTATION_NOTES.md
+
 # IDE / editor
 .vscode/
 .idea/
